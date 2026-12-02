@@ -1,0 +1,1 @@
+The original student schema is `mysql-schema.sql`; the original company schema and ER diagram are under `company-module/`. At runtime, Hibernate creates/updates all entities in the shared H2 database using `spring.jpa.hibernate.ddl-auto=update`.

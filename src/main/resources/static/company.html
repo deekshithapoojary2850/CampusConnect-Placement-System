@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CampusConnect | Placement Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/company-style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">C</div><div><b>Campus<span>Connect</span></b><small>PLACEMENT PORTAL</small></div></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav>
+        <button class="nav-link active" data-page="dashboard"><span>▦</span> Dashboard</button>
+        <button class="nav-link" data-page="companies"><span>▣</span> Companies</button>
+        <button class="nav-link" data-page="internships"><span>▤</span> Internships</button>
+        <button class="nav-link" data-page="applicants"><span>♙</span> Applicants</button>
+        <button class="nav-link" data-page="interviews"><span>◷</span> Interviews</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✦</div><b>Need a hand?</b><p>Manage your placement activities from one place.</p></div><div class="profile"><div class="avatar">D</div><div><b>Deekshitha</b><small>Placement Admin</small></div><span class="dots">•••</span></div></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><div class="eyebrow">PLACEMENT MANAGEMENT</div><h1 id="pageTitle">Dashboard</h1></div><div class="top-actions"><span class="live-dot">● System online</span><button id="companyLogout" class="small-btn" type="button">Logout</button><div class="top-avatar">D</div></div></header>
+      <section class="content">
+        <div id="notice" class="notice hidden"></div>
+        <div id="pageContent"></div>
+        <footer>CampusConnect <span>·</span> Placement & Internship Management System</footer>
+      </section>
+    </main>
+  </div>
+  <script>if(!sessionStorage.getItem("campusCompany")){location.replace("/company-login.html");}</script><script src="/company-app.js"></script>
+</body>
+</html>
